@@ -57,15 +57,6 @@ Download: https://alpha10.de/tools/Alpha10-Windows-User.php
 - Generierte Kennwörter werden **nicht** im Windows-Zwischenablageverlauf / in der Cloud gespeichert
 - Keine Telemetrie, keine Internetverbindung (außer dem optionalen Ko-fi-Link)
 
-<p align="center">
-  <img src="docs/screenshots/security.png" width="440" alt="Sicherheits-Check">
-  <img src="docs/screenshots/profiles.png" width="440" alt="Profile aufräumen">
-  <img src="docs/screenshots/ad-groups.png" width="440" alt="AD-Gruppen">
-  <img src="docs/screenshots/ad-computers.png" width="440" alt="AD-Computer">
-  <img src="docs/screenshots/history.png" width="440" alt="Anmeldeverlauf">
-  <img src="docs/screenshots/users-light.png" width="440" alt="Helles Design">
-</p>
-
 ## Systemvoraussetzungen
 
 | | |
