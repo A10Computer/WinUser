@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/logo.png" width="110" alt="Alpha10 WinUser Logo">
-
 # Alpha10 WinUser
 
 **Benutzerverwaltung für Windows 10 / 11 – lokal, remote & Active Directory**
