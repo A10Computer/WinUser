@@ -10,8 +10,7 @@
 ![Kostenlos](https://img.shields.io/badge/Preis-kostenlos-16A34A)
 
 <br>
-
-<img src="docs/screenshots/users.png" alt="Benutzerübersicht" width="900">
+Download: https://alpha10.de/tools/Alpha10-Windows-User.php
 
 </div>
 
