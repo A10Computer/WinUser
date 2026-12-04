@@ -9,8 +9,6 @@
 ![Version](https://img.shields.io/badge/Version-2.1.0-blue)
 ![Kostenlos](https://img.shields.io/badge/Preis-kostenlos-16A34A)
 
-[**Download WinUser.exe**](release/WinUser.exe) ·
-
 <br>
 
 <img src="docs/screenshots/users.png" alt="Benutzerübersicht" width="900">
