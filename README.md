@@ -77,39 +77,6 @@ Keine Installation nötig – `WinUser.exe` einfach starten.
 - Anmeldeverlauf remote: Firewallregel **„Remote-Ereignisprotokollverwaltung“** auf dem Ziel aktivieren.
 - Profilgrößen remote: Zugriff auf die Administratorfreigabe `C$` des Zielrechners.
 
-## Selbst bauen
-
-Es wird nur der in Windows enthaltene C#-Compiler benötigt (kein Visual Studio / SDK):
-
-```powershell
-powershell -ExecutionPolicy Bypass -File build.ps1
-```
-
-Ergebnis: `release\WinUser.exe`. Mit `-Dev` entsteht eine Testversion ohne UAC-Anforderung unter `build\`.
-
-### Selbsttest
-
-```powershell
-.\release\WinUser.exe --selftest "$env:USERPROFILE\Desktop\WinUser-Selbsttest.txt"
-```
-
-Legt temporär Testkonten und eine Testgruppe an, prüft alle lokalen Schreibfunktionen (inkl. echter Anmeldung mit dem gesetzten Kennwort), Richtlinien, Sicherheits-Check, Profile und Anmeldeverlauf durch Zurücklesen und entfernt anschließend alles wieder. Richtlinien werden dabei nur mit ihren aktuellen Werten zurückgeschrieben. Der Bericht landet in der angegebenen Datei.
-
-### Projektstruktur
-
-```
-src/            Quellcode (C# / WPF)
-  Native.cs        Windows-APIs (NetAPI32, WTS, MPR, DWM)
-  LocalService.cs  Lokale & Remote-Benutzer, Gruppen, Profile, Sitzungen, Protokoll
-  LocalExtras.cs   Sicherheits-Check, Richtlinien, Profile, Anmeldeverlauf
-  AdService.cs     Active Directory über LDAP (Benutzer, Gruppen, Computer)
-  SelfTest.cs      Selbsttest (--selftest)
-  MainController.cs, Dialogs.cs, App.cs   Oberfläche & Logik
-  Theme.xaml, MainWindow.xaml             Design
-assets/         Logo & Icon
-docs/           Anleitung DE+EN (PDF) & Screenshots
-release/        Fertige WinUser.exe
-```
 
 ## Unterstützen
 
