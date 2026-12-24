@@ -88,6 +88,9 @@ Wenn dir das Tool hilft, freue ich mich über einen Kaffee: **[ko-fi.com/alpha10
 
 Dieses Tool greift mit Administratorrechten auf sensible Systemfunktionen zu – unter anderem Benutzerkonten, Kennwörter, Gruppenmitgliedschaften und Benutzerprofile. Trotz sorgfältiger Entwicklung kann keine Garantie für Fehlerfreiheit übernommen werden. Die Nutzung erfolgt vollständig auf eigenes Risiko. Für Datenverlust, versehentlich gelöschte oder gesperrte Konten sowie sonstige Schäden durch die Nutzung dieses Tools wird keine Haftung übernommen.
 
+## Tool Webseite und Download
+https://alpha10.de/tools/Alpha10-Windows-User.php
+
 <div align="center">
 
 © Alpha10.de — Private nicht gewerbliche Nutzung erlaubt! - All rights reserved
