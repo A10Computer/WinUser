@@ -8,11 +8,10 @@
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4)
 ![Version](https://img.shields.io/badge/Version-2.1.0-blue)
 ![Kostenlos](https://img.shields.io/badge/Preis-kostenlos-16A34A)
-
-<br>
-Download: https://alpha10.de/tools/Alpha10-Windows-User.php
-
 </div>
+
+![AD Computer Bild](ad-computers.png)
+Download: https://alpha10.de/tools/Alpha10-Windows-User.php
 
 ---
 
